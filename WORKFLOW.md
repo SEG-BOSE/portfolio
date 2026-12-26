@@ -377,4 +377,4 @@ Example with GitHub Pages:
 
 ---
 
-**SEG BOSE** · Developer and Editor · [hello@segbose.dev](mailto:hello@segbose.dev)
+**SEG BOSE** · Developer and Editor · [s.bose1705@gmail.com](mailto:s.bose1705@gmail.com)
